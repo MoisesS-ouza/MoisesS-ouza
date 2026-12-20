@@ -12,6 +12,10 @@ I'm currently learning Python, Javascript, HTML and CSS, primarily through cours
 
 Right now, I'm developing things for fun. For example, the geography quizzes repository (inspired by Angela Yu, 100 days of code), which is basically a collection of quizzes that you have to guess what countries that continent has (I'm planning to expand this application to countries and fix some design errors).
 
+### How to contact me:
+- Linkedin: https://www.linkedin.com/in/moises-amorim-technology/
+- Gmail: https://mail.google.com/mail/u/2/#inbox
+
 ### Fun Facts:
 - I really love Asian Culture, primarily South Korea and Japan (really like k-dramas and anime)
 - I'm fascinated by games, really love this area of game development, though don't really have the ability for creating assets or scenes.
