@@ -15,7 +15,7 @@ Right now, I'm developing things for fun. For example, the geography quizzes rep
 ### Fun Facts:
 - I really love Asian Culture, primarily South Korea and Japan (really like k-dramas and anime)
 - I'm fascinated by games, really love this area of game development, though don't really have the ability for creating assets or scenes.
-- I really like pianos, but still haven't had the opportunity to actually learn how to play it
+- I really like pianos, but still haven't had the opportunity to actually learn how to play
 
 <!--
 **MoisesS-ouza/MoisesS-ouza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
