@@ -10,7 +10,7 @@ I also try to replicate some ideas that I find interesting in courses that I'm d
 
 I'm currently learning Python, Javascript, HTML and CSS, primarily through courses like 100 Days of Code, SuperSimpleDev JavaScript Course and a brazilian channel called CursoEmVideo (HTML and CSS course).
 
-Right now, I'm developing things for fun. For example, the geography quizzes repository (inspired by Angela Yu, 100 days of code), which is basically a collection of quizzes that you have to guess what countries that continent has (I'm planning to expand this application to countries and fixing some design errors).
+Right now, I'm developing things for fun. For example, the geography quizzes repository (inspired by Angela Yu, 100 days of code), which is basically a collection of quizzes that you have to guess what countries that continent has (I'm planning to expand this application to countries and fix some design errors).
 
 ### Fun Facts:
 - I really love Asian Culture, primarily South Korea and Japan (really like k-dramas and anime)
