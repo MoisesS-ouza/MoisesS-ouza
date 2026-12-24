@@ -8,7 +8,7 @@ Currently, I'm doing an interneship at GQS (Creative Computing), which is a lab 
 
 I also try to replicate some ideas that I find interesting in courses that I'm doing or have done. My main focus right now is building a solid foundation in Python and Javascript (web development).
 
-I'm currently learning Python, Javascript, HTML and CSS, primarily through courses like 100 Days of Code, SuperSimpleDev JavaScript Course and a brazilian channel called CursoEmVideo (HTML and CSS course).
+I'm currently learning Python, Javascript, HTML and CSS, primarily through courses like 100 Days of Code, SuperSimpleDev JavaScript Course, etc.
 
 Right now, I'm developing things for fun. For example, the geography quizzes repository (inspired by Angela Yu, 100 days of code), which is basically a collection of quizzes that you have to guess what countries that continent has (I'm planning to expand this application to countries and fix some design errors).
 
